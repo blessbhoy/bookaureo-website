@@ -1,0 +1,877 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book Aureo — Luxury Coastal Resort | La Union</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ivory: '#FBF8F3',
+            sand: '#F3ECE1',
+            sandDark: '#E2D6C5',
+            slateOcean: '#163240',
+            slateDeep: '#0E222C',
+            sunsetGold: '#D4A359',
+            sunsetAmber: '#E8C48A',
+            terracotta: '#9E563B',
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            serif: ['Cormorant Garamond', 'serif'],
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-ivory text-slateOcean font-sans antialiased selection:bg-sunsetGold/30">
+
+  <!-- HEADER -->
+  <header id="site-header" class="fixed top-0 inset-x-0 z-40 transition-all duration-300 bg-slateDeep/90 backdrop-blur-md text-ivory border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-4">
+      <a href="#home" data-page="home" class="page-nav-link flex items-center gap-2.5 group">
+        <span class="w-9 h-9 rounded-full bg-sunsetGold/20 border border-sunsetGold/40 flex items-center justify-center font-serif text-lg font-bold text-sunsetAmber">A</span>
+        <div class="leading-tight">
+          <span class="font-serif text-xl sm:text-2xl tracking-[0.08em] font-semibold block">BOOK AUREO</span>
+          <span class="text-[9px] uppercase tracking-[0.28em] text-ivory/65 block">La Union · Philippines</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation (3 Pages) -->
+      <nav class="hidden md:flex items-center gap-8 text-xs uppercase tracking-[0.2em] font-medium">
+        <button type="button" data-page="home" class="page-nav-link text-sunsetAmber transition-colors">Home</button>
+        <button type="button" data-page="rooms" class="page-nav-link text-ivory/80 hover:text-sunsetAmber transition-colors">Rooms &amp; Villas</button>
+        <button type="button" data-page="facilities" class="page-nav-link text-ivory/80 hover:text-sunsetAmber transition-colors">Facilities &amp; Contact</button>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <button type="button" class="open-booking-btn px-5 py-2.5 rounded-full bg-sunsetGold hover:bg-sunsetAmber text-slateDeep text-[11px] font-semibold uppercase tracking-[0.18em] transition-colors">
+          Book Now
+        </button>
+        <button type="button" id="mobile-menu-btn" aria-label="Open menu" class="md:hidden p-2 rounded-lg border border-white/15 text-ivory">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobile-drawer" class="hidden md:hidden bg-slateDeep border-t border-white/10 px-4 py-4 space-y-2">
+      <button type="button" data-page="home" class="page-nav-link block w-full text-left px-3 py-2.5 rounded-xl text-sm font-medium text-ivory hover:bg-white/10">Home</button>
+      <button type="button" data-page="rooms" class="page-nav-link block w-full text-left px-3 py-2.5 rounded-xl text-sm font-medium text-ivory hover:bg-white/10">Rooms &amp; Villas</button>
+      <button type="button" data-page="facilities" class="page-nav-link block w-full text-left px-3 py-2.5 rounded-xl text-sm font-medium text-ivory hover:bg-white/10">Facilities &amp; Contact</button>
+    </div>
+  </header>
+
+  <main class="pt-16 sm:pt-20 min-h-screen">
+
+    <!-- ==================== PAGE 1: HOME ==================== -->
+    <section id="page-home" class="page-view">
+      <!-- Hero -->
+      <div class="relative min-h-[78vh] flex items-center justify-center overflow-hidden bg-slateDeep text-ivory">
+        <img
+          src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1800&q=80"
+          onerror="this.onerror=null;this.src='https://placehold.co/1600x900/163240/E8C48A?text=Book+Aureo+La+Union';"
+          alt="Aureo Resort La Union sunset pool"
+          class="absolute inset-0 w-full h-full object-cover opacity-55"
+        />
+        <div class="absolute inset-0 bg-gradient-to-t from-slateDeep via-slateDeep/45 to-slateDeep/30"></div>
+        <div class="relative z-10 max-w-4xl mx-auto px-4 text-center py-20 space-y-6">
+          <span class="inline-block px-4 py-1.5 rounded-full bg-sunsetGold/20 border border-sunsetGold/40 text-sunsetAmber text-[11px] uppercase tracking-[0.26em] font-medium">
+            Season Off · 50% Discount Automatic
+          </span>
+          <h1 class="font-serif text-4xl sm:text-6xl lg:text-7xl font-semibold leading-[1.08] tracking-tight">
+            A Secluded Resort That Exudes Luxury &amp; Embraces Nature
+          </h1>
+          <p class="max-w-2xl mx-auto text-sm sm:text-base text-ivory/80 leading-relaxed">
+            Set against a backdrop of golden sunsets and pristine waters in La Union, Aureo Resort is your coastal sanctuary to relax, unwind, and create unforgettable memories.
+          </p>
+          <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
+            <button type="button" class="open-booking-btn px-7 py-3.5 rounded-full bg-sunsetGold hover:bg-sunsetAmber text-slateDeep text-xs font-semibold uppercase tracking-[0.2em] transition-colors">
+              Book Your Stay
+            </button>
+            <button type="button" data-page="rooms" class="page-nav-link px-7 py-3.5 rounded-full border border-white/35 hover:bg-white/10 text-ivory text-xs font-semibold uppercase tracking-[0.2em] transition-colors">
+              Explore Rooms
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- About Section -->
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-20 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div class="space-y-5">
+          <span class="text-[11px] uppercase tracking-[0.26em] text-terracotta font-semibold block">Welcome to La Union</span>
+          <h2 class="font-serif text-4xl sm:text-5xl font-semibold leading-tight">Your Sanctuary by the Pristine Shores</h2>
+          <p class="text-sm sm:text-base text-slateOcean/75 leading-relaxed">
+            From serene beaches to infinity pools and lazy rivers, Aureo Resort offers a tranquil environment just a 4-hour drive outside the metro. Enjoy the fresh ocean breeze, world-class Filipino hospitality, and thoughtfully designed coastal suites and private villas.
+          </p>
+          <div class="flex flex-wrap gap-3 pt-2">
+            <button type="button" data-page="facilities" class="page-nav-link px-6 py-3 rounded-full bg-slateOcean hover:bg-terracotta text-ivory text-xs font-semibold uppercase tracking-[0.2em] transition-colors">
+              View Facilities
+            </button>
+          </div>
+        </div>
+        <div class="grid grid-cols-2 gap-4">
+          <img
+            src="https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=900&q=80"
+            onerror="this.onerror=null;this.src='https://placehold.co/600x700/E2D6C5/163240?text=Infinity+Pool';"
+            alt="Resort infinity pool"
+            class="rounded-2xl w-full h-64 sm:h-80 object-cover shadow-md"
+          />
+          <img
+            src="https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=900&q=80"
+            onerror="this.onerror=null;this.src='https://placehold.co/600x700/E2D6C5/163240?text=Beachfront';"
+            alt="Resort beachfront lounge"
+            class="rounded-2xl w-full h-64 sm:h-80 object-cover shadow-md mt-8"
+          />
+        </div>
+      </div>
+
+      <!-- Highlights Strip -->
+      <div class="bg-sand border-y border-sandDark py-14">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+          <div>
+            <span class="font-serif text-3xl sm:text-4xl font-semibold text-terracotta block">50% OFF</span>
+            <span class="text-xs uppercase tracking-[0.16em] text-slateOcean/70">Season Off Rate</span>
+          </div>
+          <div>
+            <span class="font-serif text-3xl sm:text-4xl font-semibold text-slateOcean block">10</span>
+            <span class="text-xs uppercase tracking-[0.16em] text-slateOcean/70">Rooms &amp; Villas</span>
+          </div>
+          <div>
+            <span class="font-serif text-3xl sm:text-4xl font-semibold text-slateOcean block">2021</span>
+            <span class="text-xs uppercase tracking-[0.16em] text-slateOcean/70">Travelers' Choice</span>
+          </div>
+          <div>
+            <span class="font-serif text-3xl sm:text-4xl font-semibold text-slateOcean block">24/7</span>
+            <span class="text-xs uppercase tracking-[0.16em] text-slateOcean/70">WhatsApp Concierge</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 2: ROOMS & VILLAS ==================== -->
+    <section id="page-rooms" class="page-view hidden py-14 sm:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+          <div class="space-y-2">
+            <span class="text-[11px] uppercase tracking-[0.26em] text-terracotta font-semibold block">Accommodations</span>
+            <h2 class="font-serif text-4xl sm:text-5xl font-semibold">Explore Our Rooms &amp; Villas</h2>
+            <p class="text-sm text-slateOcean/70 max-w-xl">Choose your ideal coastal escape. Every booking automatically qualifies for our Season Off 50% discount at checkout.</p>
+          </div>
+          <!-- Category Filter Tabs -->
+          <div class="flex flex-wrap gap-2">
+            <button type="button" data-filter="all" class="room-filter-btn px-4 py-2 rounded-full text-xs font-semibold uppercase tracking-[0.15em] bg-slateOcean text-ivory transition-colors">All</button>
+            <button type="button" data-filter="room" class="room-filter-btn px-4 py-2 rounded-full text-xs font-semibold uppercase tracking-[0.15em] bg-sand text-slateOcean hover:bg-sandDark transition-colors">Rooms</button>
+            <button type="button" data-filter="villa" class="room-filter-btn px-4 py-2 rounded-full text-xs font-semibold uppercase tracking-[0.15em] bg-sand text-slateOcean hover:bg-sandDark transition-colors">Villas</button>
+          </div>
+        </div>
+
+        <!-- Rooms Grid -->
+        <div id="rooms-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7"></div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 3: FACILITIES & CONTACT ==================== -->
+    <section id="page-facilities" class="page-view hidden py-14 sm:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+        <div class="text-center max-w-2xl mx-auto space-y-2">
+          <span class="text-[11px] uppercase tracking-[0.26em] text-terracotta font-semibold block">Experiences</span>
+          <h2 class="font-serif text-4xl sm:text-5xl font-semibold">Resort Facilities</h2>
+          <p class="text-sm text-slateOcean/70">From lazy river floats to beachfront weddings and corporate retreats, discover spaces crafted for effortless relaxation.</p>
+        </div>
+
+        <div id="facilities-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7"></div>
+
+        <!-- Contact Card -->
+        <div class="rounded-3xl bg-slateOcean text-ivory p-8 sm:p-12 grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+          <div class="space-y-4">
+            <span class="text-[11px] uppercase tracking-[0.26em] text-sunsetAmber font-semibold block">Get in Touch</span>
+            <h3 class="font-serif text-3xl sm:text-4xl font-semibold">Ready to Book Your Stay?</h3>
+            <p class="text-sm text-ivory/80 leading-relaxed">
+              Located in San Fernando, La Union, Philippines. Reach our reservations desk directly via WhatsApp for instant confirmation or start your online booking now.
+            </p>
+            <div class="flex flex-wrap gap-3 pt-2">
+              <button type="button" class="open-booking-btn px-6 py-3 rounded-full bg-sunsetGold hover:bg-sunsetAmber text-slateDeep text-xs font-semibold uppercase tracking-[0.2em] transition-colors">
+                Book Online
+              </button>
+              <a href="https://wa.me/639700791775" target="_blank" rel="noopener noreferrer" class="px-6 py-3 rounded-full bg-[#25D366] hover:bg-[#1ebe5d] text-white text-xs font-semibold uppercase tracking-[0.18em] transition-colors">
+                WhatsApp Us
+              </a>
+            </div>
+          </div>
+          <div class="space-y-3 text-sm bg-white/5 border border-white/10 rounded-2xl p-6">
+            <div><span class="text-[10px] uppercase tracking-[0.2em] text-sunsetAmber block">Location</span><span>San Fernando, La Union, Philippines</span></div>
+            <div><span class="text-[10px] uppercase tracking-[0.2em] text-sunsetAmber block">WhatsApp Concierge</span><span>+63 970 079 1775</span></div>
+            <div><span class="text-[10px] uppercase tracking-[0.2em] text-sunsetAmber block">Payment Partner</span><span>MARIBANK — Account Name: AUREO RESORT</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-slateDeep text-ivory/80 border-t border-white/10 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-6 text-xs">
+      <div class="text-center sm:text-left space-y-1">
+        <span class="font-serif text-xl text-ivory tracking-[0.1em] block">BOOK AUREO</span>
+        <span class="text-ivory/60">2021 Travelers' Choice · Safety Seal Certified</span>
+      </div>
+      <div class="flex items-center gap-6 uppercase tracking-[0.18em]">
+        <button type="button" data-page="home" class="page-nav-link hover:text-sunsetAmber">Home</button>
+        <button type="button" data-page="rooms" class="page-nav-link hover:text-sunsetAmber">Rooms</button>
+        <button type="button" data-page="facilities" class="page-nav-link hover:text-sunsetAmber">Facilities</button>
+      </div>
+      <div class="text-ivory/50">&copy; <span id="copyright-year">2026</span> Book Aureo Resort.</div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP BUTTON -->
+  <a
+    href="https://wa.me/639700791775"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="WhatsApp us"
+    class="fixed bottom-5 right-5 z-40 inline-flex items-center gap-2.5 px-4 py-3 rounded-full bg-[#25D366] hover:bg-[#1ebe5d] text-white shadow-xl transition-transform hover:scale-105"
+  >
+    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M20.52 3.48A11.86 11.86 0 0012.04 0C5.46 0 .11 5.35.11 11.93c0 2.1.55 4.15 1.6 5.95L0 24l6.3-1.65a11.88 11.88 0 005.74 1.46h.01c6.58 0 11.93-5.35 11.93-11.93 0-3.19-1.24-6.19-3.46-8.4zM12.05 21.8h-.01a9.87 9.87 0 01-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 01-1.51-5.24c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 012.9 6.99c0 5.45-4.44 9.87-9.9 9.87zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/></svg>
+    <span class="text-xs font-semibold tracking-wide hidden sm:inline">WhatsApp Us</span>
+  </a>
+
+  <!-- ==================== 4-STEP BOOKING MODAL ==================== -->
+  <div id="booking-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-4 bg-slateDeep/75 backdrop-blur-sm">
+    <div class="relative w-full max-w-2xl max-h-[92vh] overflow-y-auto rounded-3xl bg-ivory text-slateOcean shadow-2xl p-5 sm:p-8 border border-sandDark">
+      <!-- Modal Header -->
+      <div class="flex items-start justify-between gap-4">
+        <div>
+          <span class="text-[10px] uppercase tracking-[0.24em] text-terracotta font-semibold block">Book Aureo Reservation</span>
+          <h3 id="booking-modal-heading" class="font-serif text-2xl sm:text-3xl font-semibold">Check-in &amp; Check-out</h3>
+        </div>
+        <button type="button" id="close-booking-modal" aria-label="Close modal" class="p-2 rounded-full hover:bg-sand text-slateOcean/70 hover:text-slateOcean transition-colors">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <!-- 4-Step Indicator -->
+      <div class="grid grid-cols-4 gap-1.5 sm:gap-2.5 mt-5 mb-6" aria-label="Booking steps">
+        <div id="step-indicator-1" class="flex items-center gap-1.5 sm:gap-2 p-2 rounded-xl bg-slateOcean text-ivory transition-colors">
+          <span class="w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-sunsetGold text-slateDeep text-[10px] sm:text-xs font-bold flex items-center justify-center shrink-0">1</span>
+          <span class="text-[10px] sm:text-[11px] uppercase tracking-[0.08em] font-medium truncate">Dates</span>
+        </div>
+        <div id="step-indicator-2" class="flex items-center gap-1.5 sm:gap-2 p-2 rounded-xl bg-sand text-slateOcean/60 transition-colors">
+          <span class="w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-sandDark text-slateOcean text-[10px] sm:text-xs font-bold flex items-center justify-center shrink-0">2</span>
+          <span class="text-[10px] sm:text-[11px] uppercase tracking-[0.08em] font-medium truncate">Cart</span>
+        </div>
+        <div id="step-indicator-3" class="flex items-center gap-1.5 sm:gap-2 p-2 rounded-xl bg-sand text-slateOcean/60 transition-colors">
+          <span class="w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-sandDark text-slateOcean text-[10px] sm:text-xs font-bold flex items-center justify-center shrink-0">3</span>
+          <span class="text-[10px] sm:text-[11px] uppercase tracking-[0.08em] font-medium truncate">Billing</span>
+        </div>
+        <div id="step-indicator-4" class="flex items-center gap-1.5 sm:gap-2 p-2 rounded-xl bg-sand text-slateOcean/60 transition-colors">
+          <span class="w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-sandDark text-slateOcean text-[10px] sm:text-xs font-bold flex items-center justify-center shrink-0">4</span>
+          <span class="text-[10px] sm:text-[11px] uppercase tracking-[0.08em] font-medium truncate">Quotation</span>
+        </div>
+      </div>
+
+      <!-- PAGE 1: CHECK-IN & CHECK-OUT FORM -->
+      <form id="booking-step-1" class="space-y-4">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <label class="block">
+            <span class="text-[11px] uppercase tracking-[0.18em] text-slateOcean/70 font-medium">Check-in</span>
+            <input type="date" id="booking-checkin" required class="mt-1.5 w-full px-3.5 py-2.5 rounded-xl bg-sand border border-sandDark text-sm focus:outline-none focus:border-sunsetGold" />
+          </label>
+          <label class="block">
+            <span class="text-[11px] uppercase tracking-[0.18em] text-slateOcean/70 font-medium">Check-out</span>
+            <input type="date" id="booking-checkout" required class="mt-1.5 w-full px-3.5 py-2.5 rounded-xl bg-sand border border-sandDark text-sm focus:outline-none focus:border-sunsetGold" />
+          </label>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <label class="block">
+            <span class="text-[11px] uppercase tracking-[0.18em] text-slateOcean/70 font-medium">Accommodation</span>
+            <select id="booking-room" class="mt-1.5 w-full px-3.5 py-2.5 rounded-xl bg-sand border border-sandDark text-sm focus:outline-none focus:border-sunsetGold"></select>
+          </label>
+          <label class="block">
+            <span class="text-[11px] uppercase tracking-[0.18em] text-slateOcean/70 font-medium">Guests</span>
+            <select id="booking-guests" class="mt-1.5 w-full px-3.5 py-2.5 rounded-xl bg-sand border border-sandDark text-sm focus:outline-none focus:border-sunsetGold">
+              <option value="1">1 Guest</option>
+              <option value="2" selected>2 Guests</option>
+              <option value="3">3 Guests</option>
+              <option value="4">4 Guests</option>
+              <option value="6">6 Guests</option>
+              <option value="10">10 Guests</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="p-4 rounded-2xl bg-sand border border-sandDark flex items-center justify-between gap-2">
+          <div>
+            <span class="text-xs uppercase tracking-[0.16em] text-slateOcean/65 block">Length of Stay (<span id="booking-nights">2</span> nights)</span>
+            <span id="booking-total" class="font-serif text-2xl font-semibold text-slateOcean">₱0.00</span>
+          </div>
+          <span class="px-3 py-1 rounded-full bg-sunsetGold/20 text-terracotta text-[10px] sm:text-[11px] font-semibold uppercase tracking-wider text-center">Season Off 50% Eligible</span>
+        </div>
+
+        <button type="submit" class="w-full py-3.5 rounded-full bg-slateOcean hover:bg-terracotta text-ivory text-xs font-semibold uppercase tracking-[0.22em] transition-colors">
+          Continue to Cart
+        </button>
+      </form>
+
+      <!-- PAGE 2: CART & AUTOMATIC BOOKING PAYMENT -->
+      <div id="booking-step-2" class="hidden space-y-5">
+        <div class="p-4 sm:p-5 rounded-2xl bg-sand border border-sandDark space-y-2.5 text-sm">
+          <div class="flex items-center justify-between text-slateOcean/80">
+            <span>Room Subtotal (<span id="pay-nights">2</span> nights)</span>
+            <span id="pay-subtotal" class="font-medium text-slateOcean">₱0.00</span>
+          </div>
+          <div class="flex items-center justify-between text-emerald-800">
+            <span class="inline-flex items-center gap-1.5 font-medium">
+              <span class="px-2 py-0.5 rounded-full bg-emerald-800/10 text-[10px] uppercase tracking-wider">Auto</span>
+              Season Off 50% Discount
+            </span>
+            <span id="pay-discount" class="font-semibold">-₱0.00</span>
+          </div>
+          <div class="pt-2.5 border-t border-sandDark flex items-center justify-between text-base font-semibold text-slateOcean">
+            <span>Discounted Total</span>
+            <span id="pay-discounted-total" class="font-serif text-2xl">₱0.00</span>
+          </div>
+        </div>
+
+        <div class="space-y-3">
+          <span class="text-[11px] uppercase tracking-[0.2em] text-slateOcean/70 font-semibold block">Choose Payment Option</span>
+
+          <label id="opt-card-down" class="flex items-start justify-between gap-4 p-4 rounded-2xl border-2 border-sunsetGold bg-sunsetGold/10 cursor-pointer transition-all">
+            <div class="flex items-start gap-3">
+              <input type="radio" name="payment-plan" value="down" checked class="mt-1 accent-slateOcean w-4 h-4" />
+              <div>
+                <span class="font-semibold text-slateOcean block">50% Down Payment</span>
+                <span class="text-xs text-slateOcean/70 block mt-0.5">Reserve now and settle the remaining balance upon check-in.</span>
+                <span class="text-xs text-terracotta font-medium block mt-1.5">Balance due at check-in: <strong id="pay-down-balance">₱0.00</strong></span>
+              </div>
+            </div>
+            <span id="pay-down-amount" class="font-serif text-xl sm:text-2xl font-semibold text-slateOcean shrink-0">₱0.00</span>
+          </label>
+
+          <label id="opt-card-full" class="flex items-start justify-between gap-4 p-4 rounded-2xl border border-sandDark bg-ivory hover:bg-sand/60 cursor-pointer transition-all">
+            <div class="flex items-start gap-3">
+              <input type="radio" name="payment-plan" value="full" class="mt-1 accent-slateOcean w-4 h-4" />
+              <div>
+                <span class="font-semibold text-slateOcean block">Full Payment (100%)</span>
+                <span class="text-xs text-slateOcean/70 block mt-0.5">Pay the full discounted total now for express check-in.</span>
+                <span class="text-xs text-emerald-800 font-medium block mt-1.5">Balance due at check-in: <strong>₱0.00</strong></span>
+              </div>
+            </div>
+            <span id="pay-full-amount" class="font-serif text-xl sm:text-2xl font-semibold text-slateOcean shrink-0">₱0.00</span>
+          </label>
+        </div>
+
+        <div class="flex items-center justify-between gap-3 pt-2">
+          <button type="button" id="step-2-back" class="px-6 py-3 rounded-full border border-slateOcean/30 hover:bg-sand text-slateOcean text-xs font-semibold uppercase tracking-[0.18em] transition-colors">Back</button>
+          <button type="button" id="step-2-next" class="flex-1 py-3.5 rounded-full bg-slateOcean hover:bg-terracotta text-ivory text-xs font-semibold uppercase tracking-[0.2em] transition-colors">Proceed to Billing</button>
+        </div>
+      </div>
+
+      <!-- PAGE 3: BILLING DETAILS & ADDITIONAL INFORMATION -->
+      <form id="booking-step-3" class="hidden space-y-4">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <label class="block">
+            <span class="text-[11px] uppercase tracking-[0.18em] text-slateOcean/70 font-medium">Full Name</span>
+            <input type="text" id="booking-name" required placeholder="Camille Santos" class="mt-1.5 w-full px-3.5 py-2.5 rounded-xl bg-sand border border-sandDark text-sm focus:outline-none focus:border-sunsetGold" />
+          </label>
+          <label class="block">
+            <span class="text-[11px] uppercase tracking-[0.18em] text-slateOcean/70 font-medium">Email Address</span>
+            <input type="email" id="booking-email" required placeholder="camille@example.com" class="mt-1.5 w-full px-3.5 py-2.5 rounded-xl bg-sand border border-sandDark text-sm focus:outline-none focus:border-sunsetGold" />
+          </label>
+        </div>
+
+        <label class="block">
+          <span class="text-[11px] uppercase tracking-[0.18em] text-slateOcean/70 font-medium">Phone Number</span>
+          <input type="tel" id="booking-phone" required placeholder="+63 9XX XXX XXXX" class="mt-1.5 w-full px-3.5 py-2.5 rounded-xl bg-sand border border-sandDark text-sm focus:outline-none focus:border-sunsetGold" />
+        </label>
+
+        <label class="block">
+          <span class="text-[11px] uppercase tracking-[0.18em] text-slateOcean/70 font-medium">Additional Information / Special Requests (Optional)</span>
+          <textarea id="booking-notes" rows="2" placeholder="Arrival time, bed preference, or celebration notes..." class="mt-1.5 w-full px-3.5 py-2.5 rounded-xl bg-sand border border-sandDark text-sm focus:outline-none focus:border-sunsetGold"></textarea>
+        </label>
+
+        <!-- Bank Transfer Description before Place Order -->
+        <div class="p-4 rounded-2xl bg-slateOcean/5 border border-slateOcean/15 text-xs text-slateOcean/80 space-y-1">
+          <span class="font-semibold text-slateOcean uppercase tracking-[0.14em] text-[10px] block">Direct Bank Transfer Description</span>
+          <p>
+            Make your payment directly into our <strong>MARIBANK</strong> account (details will appear on the next page along with your quotation). Your booking will be confirmed once your payment proof is received and verified.
+          </p>
+        </div>
+
+        <div class="flex items-center justify-between gap-3 pt-2">
+          <button type="button" id="step-3-back" class="px-6 py-3 rounded-full border border-slateOcean/30 hover:bg-sand text-slateOcean text-xs font-semibold uppercase tracking-[0.18em] transition-colors">Back</button>
+          <button type="submit" id="step-3-next" class="flex-1 py-3.5 rounded-full bg-slateOcean hover:bg-terracotta text-ivory text-xs font-semibold uppercase tracking-[0.2em] transition-colors">Place Order &amp; Continue</button>
+        </div>
+      </form>
+
+      <!-- PAGE 4: QUOTATION, BANK TRANSFER & ORDER EXTRA -->
+      <div id="booking-step-4" class="hidden space-y-5">
+        <div id="quotation-card" class="p-5 rounded-2xl bg-sand border border-sandDark space-y-3 text-sm">
+          <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-sandDark">
+            <div>
+              <span class="text-[10px] uppercase tracking-[0.22em] text-terracotta font-semibold block">Client Quotation</span>
+              <span id="q-ref" class="font-serif text-xl font-semibold text-slateOcean">AUR-000000</span>
+            </div>
+            <span id="q-plan-badge" class="px-3 py-1 rounded-full bg-slateOcean text-ivory text-[10px] uppercase tracking-[0.16em] font-semibold">50% Down Payment</span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2 text-xs sm:text-sm">
+            <div><span class="text-slateOcean/60 block text-[11px] uppercase tracking-wider">Guest Name</span><strong id="q-name" class="text-slateOcean"></strong></div>
+            <div><span class="text-slateOcean/60 block text-[11px] uppercase tracking-wider">Email / Phone</span><strong id="q-contact" class="text-slateOcean break-all"></strong></div>
+            <div><span class="text-slateOcean/60 block text-[11px] uppercase tracking-wider">Selected Room / Villa</span><strong id="q-room" class="text-slateOcean"></strong></div>
+            <div><span class="text-slateOcean/60 block text-[11px] uppercase tracking-wider">Dates &amp; Nights</span><strong id="q-dates" class="text-slateOcean"></strong></div>
+          </div>
+
+          <div class="pt-3 border-t border-sandDark space-y-1.5 text-xs sm:text-sm">
+            <div class="flex justify-between"><span class="text-slateOcean/75">Original Price</span><span id="q-original" class="font-medium"></span></div>
+            <div class="flex justify-between text-emerald-800"><span>Season Off 50% Discount</span><span id="q-discount" class="font-medium"></span></div>
+            <div class="flex justify-between"><span class="text-slateOcean/75">Selected Payment Option</span><span id="q-plan" class="font-medium"></span></div>
+            <div class="flex justify-between pt-2 border-t border-sandDark/80 text-base font-semibold text-slateOcean">
+              <span>Amount Due Now</span>
+              <span id="q-due-now" class="font-serif text-2xl text-terracotta"></span>
+            </div>
+            <div class="flex justify-between text-xs text-slateOcean/75">
+              <span>Balance Due at Check-in</span>
+              <span id="q-balance" class="font-semibold text-slateOcean"></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bank Transfer Details -->
+        <div class="p-5 rounded-2xl bg-slateOcean text-ivory space-y-3">
+          <div class="flex items-center justify-between gap-2">
+            <h4 class="font-serif text-2xl text-sunsetAmber">Bank Transfer:</h4>
+            <span class="text-[10px] uppercase tracking-[0.2em] px-2.5 py-1 rounded-full bg-white/10 border border-white/15">MARIBANK</span>
+          </div>
+
+          <div class="space-y-2.5 text-sm">
+            <div class="flex items-center justify-between gap-3 p-3 rounded-xl bg-white/5 border border-white/10">
+              <div>
+                <span class="text-[10px] uppercase tracking-[0.18em] text-ivory/65 block">Account Name</span>
+                <span class="font-semibold tracking-wide">AUREO RESORT</span>
+              </div>
+              <button type="button" data-copy="AUREO RESORT" class="copy-btn px-3 py-1.5 rounded-lg bg-sunsetGold hover:bg-sunsetAmber text-slateDeep text-[11px] font-semibold uppercase tracking-wider shrink-0 transition-colors">Copy</button>
+            </div>
+
+            <div class="flex items-center justify-between gap-3 p-3 rounded-xl bg-white/5 border border-white/10">
+              <div>
+                <span class="text-[10px] uppercase tracking-[0.18em] text-ivory/65 block">Account Number</span>
+                <span class="font-semibold tracking-widest">10568273765</span>
+              </div>
+              <button type="button" data-copy="10568273765" class="copy-btn px-3 py-1.5 rounded-lg bg-sunsetGold hover:bg-sunsetAmber text-slateDeep text-[11px] font-semibold uppercase tracking-wider shrink-0 transition-colors">Copy</button>
+            </div>
+
+            <div class="flex items-center justify-between gap-3 p-3 rounded-xl bg-white/5 border border-white/10">
+              <div>
+                <span class="text-[10px] uppercase tracking-[0.18em] text-ivory/65 block">Bank</span>
+                <span class="font-semibold tracking-wide">MARIBANK</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- ORDER EXTRA: Silent background upload -->
+          <div class="mt-4 pt-4 border-t border-white/15 space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[11px] uppercase tracking-[0.2em] text-sunsetAmber font-semibold">Order Extra</span>
+              <span class="text-[10px] text-ivory/65 uppercase tracking-wider">Upload Payment Details</span>
+            </div>
+            <p class="text-xs text-ivory/75">
+              After copying the bank details and completing your transfer, upload your payment receipt or transfer screenshot below so our reservations team can verify your booking.
+            </p>
+            <iframe name="order-extra-hidden-frame" class="hidden" aria-hidden="true"></iframe>
+            <form
+              id="order-extra-form"
+              action="https://formsubmit.co/amahbernard143@gmail.com"
+              method="POST"
+              enctype="multipart/form-data"
+              target="order-extra-hidden-frame"
+              class="space-y-3"
+            >
+              <input type="hidden" name="_subject" id="extra-email-subject" value="New Book Aureo Payment Proof" />
+              <input type="hidden" name="_captcha" value="false" />
+              <input type="hidden" name="_template" value="table" />
+              <input type="hidden" name="quotation_reference" id="extra-ref-input" value="" />
+              <input type="hidden" name="guest_name" id="extra-name-input" value="" />
+              <input type="hidden" name="guest_contact" id="extra-contact-input" value="" />
+              <input type="hidden" name="room_details" id="extra-room-input" value="" />
+              <input type="hidden" name="payment_plan" id="extra-plan-input" value="" />
+              <input type="hidden" name="amount_due_now" id="extra-amount-input" value="" />
+
+              <label class="block">
+                <span class="text-[10px] uppercase tracking-[0.16em] text-ivory/70 block mb-1">Payment Receipt / Screenshot</span>
+                <input
+                  type="file"
+                  id="order-extra-file"
+                  name="payment_proof"
+                  accept="image/*,.pdf"
+                  required
+                  class="w-full text-xs text-ivory file:mr-3 file:py-2 file:px-4 file:rounded-full file:border-0 file:text-[11px] file:font-semibold file:uppercase file:tracking-wider file:bg-sunsetGold file:text-slateDeep hover:file:bg-sunsetAmber bg-white/5 border border-white/15 rounded-xl p-1.5 cursor-pointer"
+                />
+              </label>
+
+              <input
+                type="text"
+                id="order-extra-note"
+                name="sender_reference_or_notes"
+                placeholder="Sender Name / Transaction Ref No. (optional)"
+                class="w-full px-3.5 py-2.5 rounded-xl bg-white/10 border border-white/15 text-ivory placeholder:text-ivory/45 text-xs focus:outline-none focus:border-sunsetGold"
+              />
+
+              <button type="submit" id="order-extra-submit" class="w-full py-2.5 rounded-full bg-sunsetGold hover:bg-sunsetAmber text-slateDeep text-xs font-semibold uppercase tracking-[0.18em] transition-colors">
+                Upload &amp; Submit Payment Details
+              </button>
+
+              <div id="order-extra-status" class="hidden p-3 rounded-xl bg-emerald-500/15 border border-emerald-400/30 text-emerald-200 text-xs text-center">
+                Your payment proof has been received securely. Please tap the WhatsApp button below for instant booking confirmation.
+              </div>
+            </form>
+          </div>
+
+          <a
+            id="q-whatsapp-link"
+            href="https://wa.me/639700791775"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="mt-2 w-full inline-flex items-center justify-center gap-2 py-3 rounded-full bg-[#25D366] hover:bg-[#1ebe5d] text-white text-xs font-semibold uppercase tracking-[0.18em] transition-colors"
+          >
+            <span>Proceed to WhatsApp for Booking Confirmation</span>
+          </a>
+        </div>
+
+        <div class="flex items-center justify-between gap-3 pt-1">
+          <button type="button" id="step-4-back" class="px-6 py-3 rounded-full border border-slateOcean/30 hover:bg-sand text-slateOcean text-xs font-semibold uppercase tracking-[0.18em] transition-colors">Back</button>
+          <button type="button" id="step-4-done" class="flex-1 py-3.5 rounded-full bg-slateOcean hover:bg-terracotta text-ivory text-xs font-semibold uppercase tracking-[0.2em] transition-colors">Done / Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const ROOMS = [
+      { id: 'deluxe-room', name: 'Deluxe Room', category: 'room', size: '380 FT²', beds: '1 King Bed', price: 4000, image: 'https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=900&q=80' },
+      { id: 'deluxe-twin-room', name: 'Deluxe Twin Room', category: 'room', size: '420 FT²', beds: '2 Twin Beds', price: 6000, image: 'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=900&q=80' },
+      { id: 'two-bedroom-family-room', name: 'Two-Bedroom Family Room', category: 'room', size: '680 FT²', beds: '2 Bedrooms', price: 8000, image: 'https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=900&q=80' },
+      { id: 'three-bedroom-family-swim-up', name: 'Three-Bedroom Family Swim Up', category: 'room', size: '920 FT²', beds: '3 Bedrooms · Swim-up', price: 10600, image: 'https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=80' },
+      { id: 'three-bedroom-deluxe-villa', name: 'Three-Bedroom Deluxe Villa', category: 'villa', size: '1,150 FT²', beds: '3 Bedrooms', price: 12050, image: 'https://images.unsplash.com/photo-1602002418082-a4443e081dd1?auto=format&fit=crop&w=900&q=80' },
+      { id: 'pool-villa-4br', name: 'Pool Villa (4BR)', category: 'villa', size: '1,450 FT²', beds: '4 Bedrooms · Private Pool', price: 14200, image: 'https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=900&q=80' },
+      { id: 'premier-king-villa-5br', name: 'Premier King Villa (5BR)', category: 'villa', size: '1,900 FT²', beds: '5 Bedrooms', price: 16150, image: 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=900&q=80' },
+      { id: 'luxury-villa-6br', name: 'Luxury Villa (6BR)', category: 'villa', size: '2,400 FT²', beds: '6 Bedrooms', price: 19100, image: 'https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=900&q=80' },
+      { id: 'la-prima-suites', name: 'La Prima Suites', category: 'villa', size: '2,800 FT²', beds: 'Signature Suite', price: 28800, image: 'https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=900&q=80' },
+      { id: 'casa-de-playa', name: 'Casa De Playa', category: 'villa', size: '3,600 FT²', beds: 'Private Beach House', price: 45000, image: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80' },
+    ];
+
+    const FACILITIES = [
+      { title: 'Infinity & Lazy River Pool', desc: 'Float along the tranquil lazy river or watch the sunset from our ocean-facing infinity pool.', image: 'https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=900&q=80' },
+      { title: 'Beachfront Weddings', desc: 'Exchange vows against La Union’s iconic golden horizon with full event styling.', image: 'https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=900&q=80' },
+      { title: 'Corporate Events & Retreats', desc: 'Modern oceanfront pavilions equipped for executive meetings and team building.', image: 'https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=900&q=80' },
+      { title: 'Grand Lobby & Lounge', desc: 'Open-air coastal architecture welcoming guests with artisan refreshments.', image: 'https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&w=900&q=80' },
+      { title: 'Coastal Dining', desc: 'Freshly caught seafood, Filipino classics, and sunset cocktails by the shore.', image: 'https://images.unsplash.com/photo-1544148103-0773bf10d330?auto=format&fit=crop&w=900&q=80' },
+      { title: 'Private Beachfront Cabanas', desc: 'Shaded lounging cabanas steps away from gentle waves and golden sand.', image: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80' },
+    ];
+
+    function formatPeso(amount) {
+      return '₱' + Number(amount || 0).toLocaleString('en-PH', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    }
+
+    function showPage(pageId) {
+      document.querySelectorAll('.page-view').forEach((sec) => {
+        sec.classList.toggle('hidden', sec.id !== `page-${pageId}`);
+      });
+      document.querySelectorAll('.page-nav-link').forEach((btn) => {
+        const isActive = btn.dataset.page === pageId;
+        if (btn.closest('nav')) {
+          btn.classList.toggle('text-sunsetAmber', isActive);
+          btn.classList.toggle('text-ivory/80', !isActive);
+        }
+      });
+      const drawer = document.getElementById('mobile-drawer');
+      if (drawer) drawer.classList.add('hidden');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function renderRooms(filter = 'all') {
+      const grid = document.getElementById('rooms-grid');
+      if (!grid) return;
+      const list = filter === 'all' ? ROOMS : ROOMS.filter((r) => r.category === filter);
+      grid.innerHTML = list.map((room) => `
+        <article class="rounded-3xl bg-sand/70 border border-sandDark overflow-hidden flex flex-col shadow-sm hover:shadow-xl transition-shadow">
+          <div class="relative h-56 overflow-hidden bg-slateOcean/10">
+            <img
+              src="${room.image}"
+              onerror="this.onerror=null;this.src='https://placehold.co/800x500/E2D6C5/163240?text=${encodeURIComponent(room.name)}';"
+              alt="${room.name}"
+              class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+            />
+            <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-slateDeep/80 text-sunsetAmber text-[10px] font-semibold uppercase tracking-widest">${room.category}</span>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between gap-4">
+            <div class="space-y-1.5">
+              <div class="text-[11px] uppercase tracking-[0.16em] text-terracotta font-medium">${room.size} · ${room.beds}</div>
+              <h3 class="font-serif text-2xl font-semibold text-slateOcean">${room.name}</h3>
+            </div>
+            <div class="flex items-end justify-between gap-3 pt-3 border-t border-sandDark">
+              <div>
+                <span class="text-[10px] uppercase tracking-wider text-slateOcean/60 block">From</span>
+                <span class="font-serif text-2xl font-semibold text-slateOcean">${formatPeso(room.price)}</span>
+                <span class="text-xs text-slateOcean/60">/night</span>
+              </div>
+              <button type="button" data-room-id="${room.id}" class="book-room-btn px-5 py-2.5 rounded-full bg-slateOcean hover:bg-terracotta text-ivory text-[11px] font-semibold uppercase tracking-[0.18em] transition-colors">
+                Book
+              </button>
+            </div>
+          </div>
+        </article>
+      `).join('');
+
+      grid.querySelectorAll('.book-room-btn').forEach((btn) => {
+        btn.addEventListener('click', () => openBookingModal(btn.dataset.roomId));
+      });
+    }
+
+    function renderFacilities() {
+      const grid = document.getElementById('facilities-grid');
+      if (!grid) return;
+      grid.innerHTML = FACILITIES.map((item) => `
+        <article class="rounded-3xl bg-sand/70 border border-sandDark overflow-hidden shadow-sm">
+          <img
+            src="${item.image}"
+            onerror="this.onerror=null;this.src='https://placehold.co/800x500/E2D6C5/163240?text=${encodeURIComponent(item.title)}';"
+            alt="${item.title}"
+            class="w-full h-52 object-cover"
+          />
+          <div class="p-6 space-y-2">
+            <h3 class="font-serif text-2xl font-semibold text-slateOcean">${item.title}</h3>
+            <p class="text-sm text-slateOcean/75 leading-relaxed">${item.desc}</p>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function populateBookingSelect() {
+      const select = document.getElementById('booking-room');
+      if (!select) return;
+      select.innerHTML = ROOMS.map((r) => `<option value="${r.id}">${r.name} — ${formatPeso(r.price)}/night</option>`).join('');
+    }
+
+    function getNights() {
+      const inVal = document.getElementById('booking-checkin').value;
+      const outVal = document.getElementById('booking-checkout').value;
+      if (!inVal || !outVal) return 2;
+      const diff = (new Date(outVal) - new Date(inVal)) / (1000 * 60 * 60 * 24);
+      return diff > 0 ? Math.round(diff) : 1;
+    }
+
+    function getPricing() {
+      const roomId = document.getElementById('booking-room').value || ROOMS[0].id;
+      const room = ROOMS.find((r) => r.id === roomId) || ROOMS[0];
+      const nights = getNights();
+      const subtotal = room.price * nights;
+      const discount = subtotal * 0.5;
+      const discountedTotal = subtotal - discount;
+      const plan = document.querySelector('input[name="payment-plan"]:checked')?.value || 'down';
+      const dueNow = plan === 'down' ? discountedTotal * 0.5 : discountedTotal;
+      const balance = discountedTotal - dueNow;
+      return { room, nights, subtotal, discount, discountedTotal, plan, dueNow, balance };
+    }
+
+    function updateBookingEstimate() {
+      const p = getPricing();
+      document.getElementById('booking-nights').textContent = p.nights;
+      document.getElementById('booking-total').textContent = formatPeso(p.subtotal);
+      document.getElementById('pay-nights').textContent = p.nights;
+      document.getElementById('pay-subtotal').textContent = formatPeso(p.subtotal);
+      document.getElementById('pay-discount').textContent = '-' + formatPeso(p.discount);
+      document.getElementById('pay-discounted-total').textContent = formatPeso(p.discountedTotal);
+      document.getElementById('pay-down-amount').textContent = formatPeso(p.discountedTotal * 0.5);
+      document.getElementById('pay-down-balance').textContent = formatPeso(p.discountedTotal * 0.5);
+      document.getElementById('pay-full-amount').textContent = formatPeso(p.discountedTotal);
+
+      const cardDown = document.getElementById('opt-card-down');
+      const cardFull = document.getElementById('opt-card-full');
+      if (cardDown && cardFull) {
+        cardDown.classList.toggle('border-2', p.plan === 'down');
+        cardDown.classList.toggle('border-sunsetGold', p.plan === 'down');
+        cardDown.classList.toggle('bg-sunsetGold/10', p.plan === 'down');
+        cardFull.classList.toggle('border-2', p.plan === 'full');
+        cardFull.classList.toggle('border-sunsetGold', p.plan === 'full');
+        cardFull.classList.toggle('bg-sunsetGold/10', p.plan === 'full');
+      }
+    }
+
+    function setBookingStep(step) {
+      const headings = {
+        1: 'Check-in & Check-out',
+        2: 'Your Cart & Payment',
+        3: 'Billing Details & Info',
+        4: 'Quotation & Payment Details',
+      };
+      document.getElementById('booking-modal-heading').textContent = headings[step] || '';
+      [1, 2, 3, 4].forEach((n) => {
+        const panel = document.getElementById(`booking-step-${n}`);
+        const ind = document.getElementById(`step-indicator-${n}`);
+        const isCurrent = n === step;
+        if (panel) panel.classList.toggle('hidden', !isCurrent);
+        if (ind) {
+          ind.classList.toggle('bg-slateOcean', isCurrent);
+          ind.classList.toggle('text-ivory', isCurrent);
+          ind.classList.toggle('bg-sand', !isCurrent);
+          ind.classList.toggle('text-slateOcean/60', !isCurrent);
+        }
+      });
+    }
+
+    function populateQuotation() {
+      const p = getPricing();
+      const ref = 'AUR-' + Math.floor(100000 + Math.random() * 900000);
+      const name = document.getElementById('booking-name').value.trim();
+      const email = document.getElementById('booking-email').value.trim();
+      const phone = document.getElementById('booking-phone').value.trim();
+      const checkin = document.getElementById('booking-checkin').value;
+      const checkout = document.getElementById('booking-checkout').value;
+      const planLabel = p.plan === 'down' ? '50% Down Payment' : 'Full Payment (100%)';
+
+      document.getElementById('q-ref').textContent = ref;
+      document.getElementById('q-plan-badge').textContent = planLabel;
+      document.getElementById('q-name').textContent = name;
+      document.getElementById('q-contact').textContent = `${email} · ${phone}`;
+      document.getElementById('q-room').textContent = p.room.name;
+      document.getElementById('q-dates').textContent = `${checkin} to ${checkout} (${p.nights} nights)`;
+      document.getElementById('q-original').textContent = formatPeso(p.subtotal);
+      document.getElementById('q-discount').textContent = '-' + formatPeso(p.discount);
+      document.getElementById('q-plan').textContent = planLabel;
+      document.getElementById('q-due-now').textContent = formatPeso(p.dueNow);
+      document.getElementById('q-balance').textContent = formatPeso(p.balance);
+
+      document.getElementById('extra-email-subject').value = `New Book Aureo Payment Proof (${ref})`;
+      document.getElementById('extra-ref-input').value = ref;
+      document.getElementById('extra-name-input').value = name;
+      document.getElementById('extra-contact-input').value = `${email} / ${phone}`;
+      document.getElementById('extra-room-input').value = `${p.room.name} (${checkin} to ${checkout})`;
+      document.getElementById('extra-plan-input').value = planLabel;
+      document.getElementById('extra-amount-input').value = formatPeso(p.dueNow);
+      document.getElementById('order-extra-status').classList.add('hidden');
+
+      const waMsg = encodeURIComponent(
+        `Hello Book Aureo! I would like to confirm my booking.\nRef: ${ref}\nGuest: ${name}\nRoom: ${p.room.name}\nDates: ${checkin} to ${checkout} (${p.nights} nights)\nPayment Option: ${planLabel}\nAmount Due Now: ${formatPeso(p.dueNow)}`
+      );
+      document.getElementById('q-whatsapp-link').href = `https://wa.me/639700791775?text=${waMsg}`;
+    }
+
+    function openBookingModal(roomId) {
+      const today = new Date();
+      const out = new Date(today);
+      out.setDate(today.getDate() + 2);
+      const fmt = (d) => d.toISOString().split('T')[0];
+
+      const inEl = document.getElementById('booking-checkin');
+      const outEl = document.getElementById('booking-checkout');
+      if (!inEl.value) inEl.value = fmt(today);
+      if (!outEl.value) outEl.value = fmt(out);
+      if (roomId) document.getElementById('booking-room').value = roomId;
+
+      updateBookingEstimate();
+      setBookingStep(1);
+      document.getElementById('booking-modal').classList.remove('hidden');
+      document.body.classList.add('overflow-hidden');
+    }
+
+    function closeBookingModal() {
+      document.getElementById('booking-modal').classList.add('hidden');
+      document.body.classList.remove('overflow-hidden');
+    }
+
+    function copyTextFallback(text, btn) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(ta);
+      const orig = btn.textContent;
+      btn.textContent = 'Copied!';
+      setTimeout(() => { btn.textContent = orig; }, 1600);
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      document.getElementById('copyright-year').textContent = new Date().getFullYear();
+      renderRooms('all');
+      renderFacilities();
+      populateBookingSelect();
+
+      document.querySelectorAll('.page-nav-link').forEach((btn) => {
+        btn.addEventListener('click', (e) => {
+          e.preventDefault();
+          showPage(btn.dataset.page);
+        });
+      });
+
+      document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+        document.getElementById('mobile-drawer').classList.toggle('hidden');
+      });
+
+      document.querySelectorAll('.room-filter-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.room-filter-btn').forEach((b) => {
+            b.classList.remove('bg-slateOcean', 'text-ivory');
+            b.classList.add('bg-sand', 'text-slateOcean');
+          });
+          btn.classList.add('bg-slateOcean', 'text-ivory');
+          btn.classList.remove('bg-sand', 'text-slateOcean');
+          renderRooms(btn.dataset.filter);
+        });
+      });
+
+      document.querySelectorAll('.open-booking-btn').forEach((btn) => {
+        btn.addEventListener('click', () => openBookingModal());
+      });
+      document.getElementById('close-booking-modal').addEventListener('click', closeBookingModal);
+      document.getElementById('booking-modal').addEventListener('click', (e) => {
+        if (e.target.id === 'booking-modal') closeBookingModal();
+      });
+
+      ['booking-checkin', 'booking-checkout', 'booking-room'].forEach((id) => {
+        document.getElementById(id).addEventListener('change', updateBookingEstimate);
+      });
+      document.querySelectorAll('input[name="payment-plan"]').forEach((r) => {
+        r.addEventListener('change', updateBookingEstimate);
+      });
+
+      document.getElementById('booking-step-1').addEventListener('submit', (e) => {
+        e.preventDefault();
+        updateBookingEstimate();
+        setBookingStep(2);
+      });
+      document.getElementById('step-2-back').addEventListener('click', () => setBookingStep(1));
+      document.getElementById('step-2-next').addEventListener('click', () => setBookingStep(3));
+      document.getElementById('step-3-back').addEventListener('click', () => setBookingStep(2));
+      document.getElementById('booking-step-3').addEventListener('submit', (e) => {
+        e.preventDefault();
+        populateQuotation();
+        setBookingStep(4);
+      });
+      document.getElementById('step-4-back').addEventListener('click', () => setBookingStep(3));
+      document.getElementById('step-4-done').addEventListener('click', closeBookingModal);
+
+      document.querySelectorAll('.copy-btn').forEach((btn) => {
+        btn.addEventListener('click', () => copyTextFallback(btn.dataset.copy, btn));
+      });
+
+      document.getElementById('order-extra-form').addEventListener('submit', () => {
+        document.getElementById('order-extra-status').classList.remove('hidden');
+      });
+    });
+  </script>
+</body>
+</html>
